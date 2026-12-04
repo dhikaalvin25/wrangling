@@ -1,0 +1,8 @@
+id_produk,nama_produk,kategori,harga_satuan,total_terjual,jumlah_transaksi,total_pendapatan
+PRD-001,Teh Celup Pack,Minuman,12000,423,75,5076000
+PRD-002,Gula Pasir 1kg,Sembako,17500,498,90,8715000
+PRD-003,Susu UHT 1L,Minuman,19000,447,79,8493000
+PRD-004,Kopi Bubuk 200g,Minuman,25000,480,86,12000000
+PRD-005,Minyak Goreng 2L,Sembako,38000,570,96,21660000
+PRD-006,Beras Premium 5kg,Sembako,75000,554,97,41550000
+PRD-007,Mie Instan Dus,Makanan Instan,115000,507,89,58305000
