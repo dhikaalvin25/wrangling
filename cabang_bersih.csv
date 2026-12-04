@@ -1,0 +1,5 @@
+kode_cabang,nama_cabang,tipe_cabang,jumlah_transaksi,jumlah_pelanggan,total_unit_terjual,total_pendapatan,transaksi_pertama,transaksi_terakhir,rata_rata_transaksi,produk_terlaris,metode_dominan
+BRB,Cabang Brebes,Toko fisik,94,71,546,26818500,2025-01-05,2025-12-12,285303,Beras Premium 5kg,tunai
+ONL,Toko Online,Online,95,76,567,24399000,2025-01-02,2025-12-30,256832,Teh Celup Pack,qris
+SLW,Cabang Slawi,Toko fisik,191,107,1063,48275500,2025-01-04,2025-12-30,252751,Beras Premium 5kg,tunai
+TGL,Cabang Tegal,Toko fisik,232,117,1303,56306000,2025-01-01,2025-12-30,242698,Minyak Goreng 2L,tunai
